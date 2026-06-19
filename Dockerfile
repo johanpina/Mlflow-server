@@ -5,7 +5,7 @@ RUN pip install --no-cache-dir \
     psycopg2-binary \
     boto3
 
-ENV PORT=5010
+ENV PORT=8080
 
 CMD mlflow server \
     --backend-store-uri "${BACKEND_STORE_URI:-sqlite:///mlflow.db}" \
